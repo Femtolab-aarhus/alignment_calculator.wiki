@@ -15,26 +15,31 @@ Ubuntu 16.04.1 LTS
 ### Making sure python and compilers are installed
 In order to run the program, Python3 with numpy, scipy, matplotlib and pyqt5 must be installed.
 gcc, gfortran and the GNU Scientific Library are also highly recommended.
+gcc comes pre-installed on Ubuntu Linux.
 
 Before installing, run the command
 ```shell
 sudo apt-get update && sudo apt-get dist-upgrade
 ```
-then
+to ensure that the newest package definitions are used.
+Then install the prerequisite packages with
 ```shell
 sudo apt-get install git python3-matplotlib python3-numpy python3-scipy python3-pyqt5 gfortran libgsl-dev
 ```
+The git program is recommended for downloading the alignment calculator.
 
 ### Downloading and compiling the calculator program
-You are then ready to download and compile the alignment calculator program:
+When you are ready to download and compile the alignment calculator program, run the command
 ```shell
 git clone https://github.com/femtolab-aarhus/alignment_calculator.git
 ```
 This will create the folder ``alignment_calculator`` in the
-current directory. Change to that directory and run ``make``.
+current working directory. Change to that directory and run ``make``.
 This will compile the program.
 
-To run the program, execute the ``./GUI.py`` script.
+### Running the calculator program
+
+The graphical interface of the calculator program is opened by executing the ``./GUI.py`` script.
 
 
 ## Windows
