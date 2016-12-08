@@ -48,7 +48,7 @@ The graphical interface of the calculator program is opened by executing the ``.
 The following has been tested to work on a Windows 7 installation.
 
 ### Installing Winpython
-Download Winpython https://winpython.github.io version 3.5.2.3 Qt5
+Download Winpython https://winpython.github.io version 3.5.2.3 Qt5.
 Note that the executable file name must contain Qt5.
 Run the installation program. It will take some time to unpack.
 
@@ -59,7 +59,8 @@ After the installation program has finished,
 go to where the program files were installed.
 Run the `WinPython Control Panel` program.
 In the control panel, click the "Advanced" tab and choose "Register distribution" and click "Yes".
-This will tell Windows what to do when the user opens a .py file.
+This will let Windows know what to do when the user opens a .py file. When the distribution
+has been registered, .py files will work essentially as if they were .exe files.
 
 
 ### Downloading and running the program
