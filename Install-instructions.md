@@ -49,16 +49,18 @@ The following has been tested to work on a Windows 7 installation.
 
 ### Installing Winpython
 Download Winpython https://winpython.github.io version 3.5.2.3 Qt5
-(important Qt5 is in the executable name).
+Note that the executable file name must contain Qt5.
 Run the installation program. It will take some time to unpack.
 
-Use the installation wizard. Note where the installation files
-end up. Installing to the ``Downloads'' folder
-works fine.
+Follow the installation wizard. Note where the files are installed.
+Installing to the ``Downloads'' folder works fine.
 
 After the installation program has finished,
 go to where the program files were installed.
 Run the `WinPython Control Panel` program.
+In the control panel, click the "Advanced" tab and choose "Register distribution" and click "Yes".
+This will tell Windows what to do when the user opens a .py file.
+
 
 ### Downloading and running the program
 Download the program from
@@ -66,13 +68,20 @@ https://github.com/Femtolab-aarhus/alignment_calculator/archive/master.zip
 and unpack the zip file.
 Locate and run the GUI.py program.
 
-Since compilation of programs on windows is disproportionately complicated
+Since compilation of programs on windows is disproportionately complicated,
 precompiled .dll files are supplied with the zip file. These, however, are optimized to run
 on CPUs with the AVX instruction set, and may not work on older systems.
 
 
 ## OS X
 
-TODO
+Probably the easiest way is to run Ubuntu Linux under a virtual machine from your Mac.
+
+Otherwise, try following the instructions here to install the required python environment:
+http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
+
+You will also need a working version of both gcc and gfortran (llvm also works fine),
+and GNU make. Once these are installed, you can follow the Linux instructions above to get the program working.
+
 
 ***
