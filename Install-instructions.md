@@ -81,7 +81,7 @@ Probably the easiest way is to run Ubuntu Linux under a virtual machine from you
 Otherwise, try following the instructions here to install the required python environment:
 http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
 
-You will also need a working version of both gcc and gfortran (llvm also works fine),
+You will also need a working version of both gcc and gfortran (llvm/clang is a fine alternative),
 and GNU make. Once these are installed, you can follow the Linux instructions above to get the program working.
 
 
