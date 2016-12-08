@@ -1,5 +1,5 @@
-# Installation instructions
-Anders A. Søndergaard
+# Installing the alignment calculator program
+By Anders A. Søndergaard
 
 This document describes how to install the alignment calculator on
 the Linux, Windows and Mac OS X operating systems.
@@ -12,7 +12,7 @@ the Linux, Windows and Mac OS X operating systems.
 The following instructions have been tested on a freshly installed
 Ubuntu 16.04.1 LTS
 
-### Making sure python and compilers are installed
+### Making sure Python and compilers are installed
 In order to run the program, Python3 with numpy, scipy, matplotlib and pyqt5 must be installed.
 gcc, gfortran and the GNU Scientific Library are also highly recommended.
 gcc comes pre-installed on Ubuntu Linux.
@@ -71,18 +71,19 @@ Locate and run the GUI.py program.
 
 Since compilation of programs on windows is disproportionately complicated,
 precompiled .dll files are supplied with the zip file. These are optimized to run
-on CPUs with the AVX instruction set, and may not work on older systems.
+on CPUs with the AVX instruction set, and may therefore not work on older systems.
 
 
 ## OS X
 
-Probably the easiest way is to run Ubuntu Linux under a virtual machine from your Mac.
+Install gcc, gfortran and python3 with numpy,matplotlib,scipy and pyqt5.
 
-Otherwise, try following the instructions here to install the required python environment:
-http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
+Instead of gcc and gfortran, you can use LLVM/clang as an alternative, although this requires some editing of the Makefile.
 
-You will also need a working version of both gcc and gfortran (llvm/clang is a fine alternative),
-and GNU make. Once these are installed, you can follow the Linux instructions above to get the program working.
+     TODO: detailed instructions.
+
+Download the alignment calculator program from https://github.com/femtolab-aarhus/alignment_calculator
+and run the GUI.py file.
 
 
 ***
