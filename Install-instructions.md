@@ -35,7 +35,8 @@ git clone https://github.com/femtolab-aarhus/alignment_calculator.git
 ```
 This will create the folder ``alignment_calculator`` in the
 current working directory. Change to that directory and run ``make``.
-This will compile the program.
+This will compile the program. Note that the calculator will work albeit with limited functionality and speed
+if you do not compile the program.
 
 ### Running the calculator program
 
