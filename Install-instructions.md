@@ -13,7 +13,10 @@ The following instructions have been tested on a freshly installed
 Ubuntu 16.04.1 LTS
 
 ### Making sure python and compilers are installed
-First do
+In order to run the program, Python3 with numpy, scipy, matplotlib and pyqt5 must be installed.
+gcc, gfortran and the GNU Scientific Library are also highly recommended.
+
+Before installing, run the command
 ```shell
 sudo apt-get update && sudo apt-get dist-upgrade
 ```
