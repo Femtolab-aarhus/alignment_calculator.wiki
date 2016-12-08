@@ -1,0 +1,59 @@
+# Installation instructions
+Anders A. Søndergaard
+
+This document describes how to install the alignment calculator on
+the Linux, Windows and Mac OS X operating systems.
+
+***
+
+
+## Linux
+
+The following instructions have been tested on a freshly installed
+Ubuntu 16.04.1 LTS
+
+### Making sure python and compilers are installed
+First do
+```shell
+sudo apt-get update && sudo apt-get dist-upgrade
+```
+then
+```shell
+sudo apt-get install git python3-matplotlib python3-numpy python3-scipy python3-pyqt5 gfortran libgsl-dev
+```
+
+### Downloading and compiling the calculator program
+You are then ready to download and compile the alignment calculator program:
+```shell
+git clone https://github.com/femtolab-aarhus/alignment_calculator.git
+```
+This will create the folder ``alignment_calculator`` in the
+current directory. Change to that directory and run ``make``.
+This will compile the program.
+
+To run the program, execute the ``./GUI.py`` script.
+
+
+## Windows
+
+The following has been tested to work on a Windows 7 installation.
+
+### Installing Winpython
+Download Winpython https://winpython.github.io version 3.5.2.3 Qt5
+(important Qt5 is in the executable name).
+Run the installation program. It will take some time to unpack.
+
+Use the installation wizard. Note where the installation files
+end up. Installing to the ``Downloads'' folder
+works fine.
+
+After the installation program has finished,
+go to where the program files were installed.
+Run the `WinPython Control Panel` program.
+
+
+## OS X
+
+TODO
+
+***
