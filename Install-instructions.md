@@ -60,6 +60,16 @@ After the installation program has finished,
 go to where the program files were installed.
 Run the `WinPython Control Panel` program.
 
+### Downloading and running the program
+Download the program from
+https://github.com/Femtolab-aarhus/alignment_calculator/archive/master.zip
+and unpack the zip file.
+Locate and run the GUI.py program.
+
+Since compilation of programs on windows is disproportionately complicated
+precompiled .dll files are supplied with the zip file. These, however, are optimized to run
+on CPUs with the AVX instruction set, and may not work on older systems.
+
 
 ## OS X
 
