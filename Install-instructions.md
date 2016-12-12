@@ -96,7 +96,7 @@ https://github.com/femtolab-aarhus/alignment_calculator
 and run the GUI.py file:
 
 ```shell
-open GUI.py
+./GUI.py
 ```
 
 In the unlikely case this does not work, try with
