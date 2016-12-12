@@ -69,7 +69,7 @@ https://github.com/Femtolab-aarhus/alignment_calculator/archive/master.zip
 and unpack the zip file.
 Locate and run the GUI.py program.
 
-Since compilation of programs on windows is disproportionately complicated,
+Since compilation of programs on Windows is an unwieldly task,
 precompiled .dll files are supplied with the zip file. These are optimized to run
 on CPUs with the AVX instruction set, and may therefore not work on older systems.
 
