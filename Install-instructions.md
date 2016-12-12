@@ -93,7 +93,7 @@ Make sure you select the Python 3 version.
 
 Download the alignment calculator program from
 https://github.com/femtolab-aarhus/alignment_calculator
-and run the GUI.py file:
+and run the GUI.py file from a terminal:
 
 ```shell
 ./GUI.py
