@@ -101,7 +101,7 @@ and run the GUI.py file:
 
 In the unlikely case this does not work, try with
 ```shell
-     conda install python3-matplotlib python3-numpy python3-scipy python3-pyqt5 gfortran libgsl-dev
+conda install python3-matplotlib python3-numpy python3-scipy python3-pyqt5 gfortran libgsl-dev
 ```
 
 ## Any system
