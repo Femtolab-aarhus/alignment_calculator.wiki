@@ -13,7 +13,7 @@ The following instructions have been tested on a freshly installed
 Ubuntu 16.04.1 LTS
 
 ### Making sure Python and compilers are installed
-In order to run the program, Python3 with numpy, scipy, matplotlib and pyqt5 must be installed.
+In order to run the program, python3 with numpy, scipy, matplotlib and pyqt5 must be installed.
 gcc, gfortran and the GNU Scientific Library are also highly recommended.
 gcc comes pre-installed on Ubuntu Linux.
 
@@ -76,14 +76,37 @@ on CPUs with the AVX instruction set, and may therefore not work on older system
 
 ## OS X
 
-Install gcc, gfortran and python3 with numpy,matplotlib,scipy and pyqt5.
+### Making sure Python is installed
 
-Instead of gcc and gfortran, you can use LLVM/clang as an alternative, although this requires some editing of the Makefile.
+As it turns out, compilation on Mac, like on Windows, is less than trivial.
+Therefore, precompiled .dylib files are supplied as well.
 
-     TODO: detailed instructions.
+The alignment calculator still requires python3, numpy, scipy, matplotlib and
+pyqt5, though.
+To install these on a Mac, first 
+install Anaconda from http://continuum.io/downloads/#osx.
+Make sure you select the Python 3 version.
 
-Download the alignment calculator program from https://github.com/femtolab-aarhus/alignment_calculator
-and run the GUI.py file.
 
+
+### Downloading and running the program
+
+Download the alignment calculator program from
+https://github.com/femtolab-aarhus/alignment_calculator
+and run the GUI.py file:
+
+```shell
+open GUI.py
+```
+
+In the unlikely case this does not work, try with
+```shell
+     conda install python3-matplotlib python3-numpy python3-scipy python3-pyqt5 gfortran libgsl-dev
+```
+
+## Any system
+
+A simple way to make the program work regardless of operating system
+is to install Linux on a virtual machine, eg. with [VirtualBox](http://www.virtualbox.org). Then follow the Linux instructions.
 
 ***
