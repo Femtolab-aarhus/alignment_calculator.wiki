@@ -76,32 +76,43 @@ on CPUs with the AVX instruction set, and may therefore not work on older system
 
 ## OS X
 
-### Making sure Python is installed
+This guide is written without access to a mac. Your mileage may vary!
 
-As it turns out, compilation on Mac, like on Windows, is less than trivial.
-Therefore, precompiled .dylib files are supplied as well.
+### Installing prerequisite programs
 
-The alignment calculator still requires python3, numpy, scipy, matplotlib and
-pyqt5, though.
-To install these on a Mac, first 
+The alignment calculator requires python3, numpy, scipy, matplotlib and
+pyqt5. 
+To install these on a Mac, just 
 install Anaconda from http://continuum.io/downloads/#osx.
 Make sure you select the Python 3 version.
 
+It is also strongly recommended to install GSL and compile the U2d and propagation
+libraries. To do so,
+install gsl with the terminal command
+```shell
+conda install gsl-devel
+```
+You may also/in stead need
+```shell
+conda install gsl
+```
+Install the Fortran and C compilers gfortran and gcc from http://gcc.gnu.org/wiki/GFortranBinaries#MacOS
 
-
-### Downloading and running the program
+### Downloading and compiling the program
 
 Download the alignment calculator program from
 https://github.com/femtolab-aarhus/alignment_calculator
-and run the GUI.py file from a terminal:
+
+
+In the alignment calculator folder, from a terminal run the command
+```shell
+make CC=/usr/local/gfortran/bin/gcc libpropagation.dylib libU2d.dylib
+```
+
+You can then run the GUI.py program with:
 
 ```shell
 ./GUI.py
-```
-
-In the unlikely case this does not work, try the following command first:
-```shell
-conda install python3-matplotlib python3-numpy python3-scipy python3-pyqt5
 ```
 
 ## Any system
