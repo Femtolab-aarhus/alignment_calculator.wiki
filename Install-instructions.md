@@ -76,7 +76,7 @@ on CPUs with the AVX instruction set, and may therefore not work on older system
 
 ## OS X
 
-This guide is written with limited access to a (borrowed) mac. Your mileage may vary!
+This guide is written with limited access to a borrowed mac (thanks Adam Chatterly). Your mileage may vary!
 
 ### Installing prerequisite programs
 
